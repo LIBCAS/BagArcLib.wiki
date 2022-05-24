@@ -1,1 +1,52 @@
-ToDo
+# Bagitování
+1. Po spuštění se nám zobrazí okno s možností vybrat adresář (defaultně se v textovém poli zobrazuje domovský adresář uživatele).
+
+![1](https://user-images.githubusercontent.com/44568581/170017565-97128d60-336b-43ca-86d6-7da1a67eb4b8.png)
+
+2. Kliknutím na tlačítko **Výběr** se nám zobrazí adresářová struktura. Zvolíme adresář, kde máme uloženy archivy/exporty z Krameria, které chceme zBagArcLibovat.
+
+   A klikneme na tlačítko **Open**.
+
+![2](https://user-images.githubusercontent.com/44568581/170017631-6abc4c74-8356-42c5-8843-d72b82b5ebc3.png)
+
+3. Námi vybraný adresář se nám nyní zobrazuje v textovém poli.
+
+   Klikneme na tlačítko **OK**.
+
+![3](https://user-images.githubusercontent.com/44568581/170018226-f2d4c41f-c7bb-4f43-81dd-ba75c68c1fa5.png)
+
+4. Tlačítkem **OK** spustíme funkci, která daný archiv zBagArcLibuje.
+
+   Jakmile je proces dokončen, objeví se okno s touto informací.
+
+![4](https://user-images.githubusercontent.com/44568581/170018556-b7d07b31-ccdb-410e-9486-d3b626fc9ab0.png)
+
+
+5. Výsledkem je zip soubor **archive_xxx.zip** nebo **xxx.zip** (kde xxx jsou čísla za složkou archive_xxx nebo čísla exportované složky, kterou jsme chtěli zBagArcLibovat, a soubor archive_xxx.sums nebo xxx.sums, který obsahuje MD5 **archive_xxx.zip** nebo **xxx.zip**. Oba tyto soubory se nachází ve vybraném adresáři.
+
+![6](https://user-images.githubusercontent.com/44568581/170018733-7e17e894-edde-439d-8da6-01f59189d00c.png)
+
+## Upozornění
+1. Aplikace zBagArcLibuje jen **složky** či soubory ve formátu **.tar**.
+2. Vybraná složka může obsahovat archivní/exportní soubor, které mohou být **složkou** nebo mít **.tar** formát. Aplikace obsah ostatních nearchivních/neexportních souborů ve formátu **složky** či **.tar** zBagArcLibuje, kromě souborů, které obsahují složku **data**, a složky jménem **bagarchive**.
+3. Aplikace **se neumí zanořovat**, bere jen archivní/exportní soubory ve zvoleném adresáři.
+4. Aplikace **se neumí zanořovat** ani v rámci **exportního souboru**.
+5. Aplikace spolehá, že archivní soubory mají název ve tvaru: **archive_xxx**, kde **xxx** může být cokoli. Všechny ostatní jsou pro něj **exportní soubory**.
+6. Výsledné BagArcLiby archivních souborů **archive_xxx**, které mají **více než jednu podsložku** se objeví ve složce **bagarchive** ve zvoleném adresáři na začátku. Jméno výsledných souborů je v tomto tvaru: **archive_xxx**, kde **xxx** je jméno podsložky.
+* archive_xxx a složka bagarchive:
+
+![vstupnislozka](https://user-images.githubusercontent.com/44568581/170021374-83f1abc8-0b1c-41fd-908f-20fa5831ebce.png)
+
+* Obsah složky archive_xxx:
+
+![obsaharchivu](https://user-images.githubusercontent.com/44568581/170021403-cca653f3-e5ee-4e74-8c21-f906bcdfeb21.png)
+
+* Obsah složky bagarchive:
+
+![bagarchive](https://user-images.githubusercontent.com/44568581/170021409-b923c560-b502-493e-9a7f-faa83fae9544.png)
+
+
+
+# Odbagitování
+
+# Kontrola archivních balíčků
