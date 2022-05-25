@@ -11,6 +11,8 @@
 
 3. Námi vybraný adresář se nám nyní zobrazuje v textovém poli.
 
+   Zaklikneme možnost **zbagitovat**.
+
    Klikneme na tlačítko **OK**.
 
 ![3](https://user-images.githubusercontent.com/44568581/170018226-f2d4c41f-c7bb-4f43-81dd-ba75c68c1fa5.png)
@@ -22,7 +24,7 @@
 ![4](https://user-images.githubusercontent.com/44568581/170018556-b7d07b31-ccdb-410e-9486-d3b626fc9ab0.png)
 
 
-5. Výsledkem je zip soubor **archive_xxx.zip** nebo **xxx.zip** (kde xxx jsou čísla za složkou archive_xxx nebo čísla exportované složky, kterou jsme chtěli zBagArcLibovat, a soubor archive_xxx.sums nebo xxx.sums, který obsahuje MD5 **archive_xxx.zip** nebo **xxx.zip**. Oba tyto soubory se nachází ve vybraném adresáři.
+5. Výsledkem je zip soubor **archive_xxx.zip** nebo **xxx.zip** (kde xxx jsou čísla za složkou archive_xxx nebo čísla exportované složky, kterou jsme chtěli zBagArcLibovat) a soubor archive_xxx.sums nebo xxx.sums, který obsahuje MD5 **archive_xxx.zip** nebo **xxx.zip**. Oba tyto soubory se nachází ve vybraném adresáři.
 
 ![6](https://user-images.githubusercontent.com/44568581/170018733-7e17e894-edde-439d-8da6-01f59189d00c.png)
 
@@ -58,5 +60,45 @@ Zbagitování archivu:
 
 
 # Odbagitování
+1. Po spuštění se nám zobrazí okno s možností vybrat adresář (defaultně se v textovém poli zobrazuje domovský adresář uživatele).
+
+![1](https://user-images.githubusercontent.com/44568581/170193693-3b1c9522-172a-4ef0-b985-8b236c502602.png)
+
+
+2. Kliknutím na tlačítko **Výběr** se nám zobrazí adresářová struktura. Zvolíme adresář, kde máme uloženy zabegitované balíčky, které chceme odbagitovat.
+
+   A klikneme na tlačítko **Open**.
+
+![2](https://user-images.githubusercontent.com/44568581/170193745-ea84f67f-0d97-4842-b985-d6475a8b4486.png)
+
+
+3. Námi vybraný adresář se nám nyní zobrazuje v textovém poli.
+
+   Zaklikneme možnost **odbagitovat**.
+
+   Klikneme na tlačítko **OK**.
+
+![3](https://user-images.githubusercontent.com/44568581/170193904-d8114994-a607-4713-8471-5b2d59ae31ca.png)
+
+
+4. Tlačítkem **OK** spustíme funkci, která bahitované balíčky v dané složce odbagituje.
+
+   Jakmile je proces dokončen, objeví se okno s touto informací.
+
+
+![4](https://user-images.githubusercontent.com/44568581/170194201-bf121112-391d-4ae0-a593-1c2cb187f0a2.png)
+
+
+5. Výsledkem je **archive_xxx** nebo **xxx** (kde xxx jsou čísla za bagitovacím balíčkem archive_xxx.zip nebo čísla za bagitovacím balíčkem exportované složky, kterou jsme chtěli odbagitovat).
+
+Před použitím funkce:
+
+![pred](https://user-images.githubusercontent.com/44568581/170195671-132e88e8-a8f9-4319-9cc8-4baaac74784e.png)
+
+
+Po spuštění funkce odbagitování:
+
+![po](https://user-images.githubusercontent.com/44568581/170195679-0549c3b0-149b-489a-b353-4a30c30a217a.png)
+
 
 # Kontrola archivních balíčků
