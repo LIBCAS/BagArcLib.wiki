@@ -102,7 +102,7 @@ Po spuštění funkce odbagitování:
 
 ## Upozornění
 1. Aplikace odbagituje jen soubory ve formátu **archive_xxx.zip**.
-2. Aplikace se neumí zanořovat**, bere jen zbagitované balíčky ve zvoleném adresáři.
+2. Aplikace se neumí zanořovat, bere jen zbagitované balíčky ve zvoleném adresáři.
 3. Aplikace spolehá, že zbagitobané balíčky mají název ve tvaru: **archive_xxx.zip**, kde **xxx** může být cokoli.
 
 
