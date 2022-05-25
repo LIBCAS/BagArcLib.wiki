@@ -3,7 +3,7 @@
 
 ![1](https://user-images.githubusercontent.com/44568581/170017565-97128d60-336b-43ca-86d6-7da1a67eb4b8.png)
 
-2. Kliknutím na tlačítko **Výběr** se nám zobrazí adresářová struktura. Zvolíme adresář, kde máme uloženy archivy/exporty z Krameria, které chceme zBagArcLibovat.
+2. Kliknutím na tlačítko **Výběr** se nám zobrazí adresářová struktura. Zvolíme adresář, kde máme uloženy archivy/exporty z Krameria, které chceme zbagitovat.
 
    A klikneme na tlačítko **Open**.
 
@@ -17,20 +17,20 @@
 
 ![3](https://user-images.githubusercontent.com/44568581/170018226-f2d4c41f-c7bb-4f43-81dd-ba75c68c1fa5.png)
 
-4. Tlačítkem **OK** spustíme funkci, která daný archiv zBagArcLibuje.
+4. Tlačítkem **OK** spustíme funkci, která daný archiv zbagituje.
 
    Jakmile je proces dokončen, objeví se okno s touto informací.
 
 ![4](https://user-images.githubusercontent.com/44568581/170018556-b7d07b31-ccdb-410e-9486-d3b626fc9ab0.png)
 
 
-5. Výsledkem je zip soubor **archive_xxx.zip** nebo **xxx.zip** (kde xxx jsou čísla za složkou archive_xxx nebo čísla exportované složky, kterou jsme chtěli zBagArcLibovat) a soubor archive_xxx.sums nebo xxx.sums, který obsahuje MD5 **archive_xxx.zip** nebo **xxx.zip**. Oba tyto soubory se nachází ve vybraném adresáři.
+5. Výsledkem je zip soubor **archive_xxx.zip** nebo **xxx.zip** (kde xxx jsou čísla za složkou archive_xxx nebo čísla exportované složky, kterou jsme chtěli zbagitovat) a soubor archive_xxx.sums nebo xxx.sums, který obsahuje MD5 **archive_xxx.zip** nebo **xxx.zip**. Oba tyto soubory se nachází ve vybraném adresáři.
 
 ![6](https://user-images.githubusercontent.com/44568581/170018733-7e17e894-edde-439d-8da6-01f59189d00c.png)
 
 ## Upozornění
-1. Aplikace zBagArcLibuje jen **složky** či soubory ve formátu **.tar**.
-2. Vybraná složka může obsahovat archivní/exportní soubor, které mohou být **složkou** nebo mít **.tar** formát. Aplikace obsah ostatních nearchivních/neexportních souborů ve formátu **složky** či **.tar** zBagArcLibuje, kromě souborů, které obsahují složku **data**, a složky jménem **bagarchive**.
+1. Aplikace zbagituje jen **složky** či soubory ve formátu **.tar**.
+2. Vybraná složka může obsahovat archivní/exportní soubor, které mohou být **složkou** nebo mít **.tar** formát. Aplikace obsah ostatních nearchivních/neexportních souborů ve formátu **složky** či **.tar** zbagituje, kromě souborů, které obsahují složku **data**, a složky jménem **bagarchive**.
 3. Aplikace **se neumí zanořovat**, bere jen archivní/exportní soubory ve zvoleném adresáři.
 4. Aplikace **se neumí zanořovat** ani v rámci **exportního souboru**.
 5. Aplikace spolehá, že archivní soubory mají název ve tvaru: **archive_xxx**, kde **xxx** může být cokoli. Všechny ostatní jsou pro něj **exportní soubory**.
@@ -81,7 +81,7 @@ Zbagitování archivu:
 ![3](https://user-images.githubusercontent.com/44568581/170193904-d8114994-a607-4713-8471-5b2d59ae31ca.png)
 
 
-4. Tlačítkem **OK** spustíme funkci, která bahitované balíčky v dané složce odbagituje.
+4. Tlačítkem **OK** spustíme funkci, která bagitované balíčky v dané složce odbagituje.
 
    Jakmile je proces dokončen, objeví se okno s touto informací.
 
@@ -99,6 +99,11 @@ Před použitím funkce:
 Po spuštění funkce odbagitování:
 
 ![po](https://user-images.githubusercontent.com/44568581/170195679-0549c3b0-149b-489a-b353-4a30c30a217a.png)
+
+## Upozornění
+1. Aplikace odbagituje jen soubory ve formátu **archive_xxx.zip**.
+2. Aplikace se neumí zanořovat**, bere jen zbagitované balíčky ve zvoleném adresáři.
+3. Aplikace spolehá, že zbagitobané balíčky mají název ve tvaru: **archive_xxx.zip**, kde **xxx** může být cokoli.
 
 
 # Kontrola archivních balíčků
