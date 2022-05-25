@@ -89,7 +89,7 @@ Zbagitování archivu:
 ![4](https://user-images.githubusercontent.com/44568581/170194201-bf121112-391d-4ae0-a593-1c2cb187f0a2.png)
 
 
-5. Výsledkem je **archive_xxx** nebo **xxx** (kde xxx jsou čísla za bagitovacím balíčkem archive_xxx.zip nebo čísla za bagitovacím balíčkem exportované složky, kterou jsme chtěli odbagitovat).
+5. Výsledkem je **archive_xxx** (kde xxx jsou čísla za bagitovacím balíčkem archive_xxx.zip nebo čísla za bagitovacím balíčkem exportované složky, kterou jsme chtěli odbagitovat).
 
 Před použitím funkce:
 
