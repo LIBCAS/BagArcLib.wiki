@@ -107,3 +107,49 @@ Po spuštění funkce odbagitování:
 
 
 # Kontrola archivních balíčků
+1. Po spuštění se nám zobrazí okno s možností vybrat adresář (defaultně se v textovém poli zobrazuje domovský adresář uživatele).
+
+![1](https://user-images.githubusercontent.com/44568581/170017565-97128d60-336b-43ca-86d6-7da1a67eb4b8.png)
+
+2. Kliknutím na tlačítko **Výběr** se nám zobrazí adresářová struktura. Zvolíme adresář, kde máme uloženy archivy/exporty z Krameria, které chceme zbagitovat.
+
+   A klikneme na tlačítko **Open**.
+
+![2](https://user-images.githubusercontent.com/44568581/170017631-6abc4c74-8356-42c5-8843-d72b82b5ebc3.png)
+
+3. Námi vybraný adresář se nám nyní zobrazuje v textovém poli.
+
+   Zaklikneme možnost **kontrola archivních balíčků**.
+
+   Klikneme na tlačítko **OK**.
+
+![3](https://user-images.githubusercontent.com/44568581/170227142-7ebb3c19-c700-477d-a889-8aa59db1b1f2.png)
+
+
+4. Tlačítkem **OK** spustíme funkci, která daný archiv zkontroluje.
+
+   Jakmile je proces dokončen, objeví se okno s touto informací.
+
+
+![4](https://user-images.githubusercontent.com/44568581/170227241-1ef4efea-d1af-49a4-af0e-41e30a9980ce.png)
+
+
+5. Výsledek kontroly můžeme vidět na hlavní obrazovce. Máme tři barevná odlišení:
+
+   * **zelená** - vše je v pořádku
+
+   * **oranžová** - chtělo by to ručně překontrolovat
+
+   * **červená** - něco je špatně
+
+![5](https://user-images.githubusercontent.com/44568581/170228344-864a636b-a3cb-4ba2-a8f5-3f37b1b58de6.png)
+
+## Upozornění
+1. Aplikace zkontroluje jen archivy ve formátu **archive_xxx**.
+2. Aplikace se neumí zanořovat, bere jen archivní balíčky ve zvoleném adresáři.
+
+## Co vše se kontroluje a jaká je struktura
+[Archivní balíčky - struktura a kontroly.pdf](https://github.com/LIBCAS/BagArcLib/files/8769690/Archivni.balicky.-.struktura.a.kontroly.pdf)
+
+
+
