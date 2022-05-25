@@ -46,6 +46,16 @@
 ![bagarchive](https://user-images.githubusercontent.com/44568581/170021409-b923c560-b502-493e-9a7f-faa83fae9544.png)
 
 
+## Struktura archivu a zbagitovaného archivu
+Archiv:
+
+![archiv](https://user-images.githubusercontent.com/44568581/170186090-4a31e6e2-7825-42b7-ac0b-9d76725fdb12.png)
+
+
+Zbagitování archivu:
+
+![bag](https://user-images.githubusercontent.com/44568581/170186096-d113f5dc-7dad-48b3-8e5e-30df15d685f0.png)
+
 
 # Odbagitování
 
